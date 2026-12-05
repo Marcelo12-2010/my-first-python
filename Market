@@ -1,0 +1,20 @@
+print("welcome")
+totale=0 
+messi=input("هل تريد اضافة منتج؟")
+while messi=="نعم":
+	pele=input("ثمن المنتج")
+	neymar=input("الكمية")
+	pele2=int(pele)
+	neymar2=int(neymar)
+	totale1=neymar2*pele2
+	print(f"{totale1} الحساب الان")
+	cr7=input("هل تريد ان تضيف منتج اخر؟")
+	if messi=="نعم":
+		pele3=input("ثمن المنتج الجديد")
+		neymar3=input("كمية المنتج الجديد")
+		pele4=int(pele3)
+		neymar4=int(neymar3)
+		zidane=(pele4*neymar4)+totale1
+		print(f"{zidane} المجموع الجديد:")
+	else:
+		print("شكرا")
