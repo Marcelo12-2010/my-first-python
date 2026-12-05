@@ -1,0 +1,22 @@
+name=input()
+cr7=input("هل تريد البدا")
+while cr7=="نعم":
+	first_note=input()
+	second_note=input()
+	third_note=input()
+	print(name.upper())
+	pele=(int(first_note)+int(second_note)+int(third_note))/3
+	print(f"معدلك هو {pele}") 
+	if pele>14:
+		print("ممتاز")
+	elif pele<14 and pele>=10:
+		print("متوسط")
+	else:
+		print("ضعيف")
+	messi=input()
+	print(f"note:{messi}")
+	print(f"{len(messi.split())}")
+	print("do you want to enter another    student?")
+	cr7=input()
+	if cr7=="لا":
+		print("انتهت الجلسة")
