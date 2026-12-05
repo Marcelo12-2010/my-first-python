@@ -1,4 +1,4 @@
-print("welcome")
+print("welcome ")
 totale=0 
 messi=input("هل تريد اضافة منتج؟")
 while messi=="نعم":
